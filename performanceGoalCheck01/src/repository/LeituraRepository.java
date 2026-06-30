@@ -6,7 +6,7 @@ public interface LeituraRepository {
 
 		public void listarTodosProdutos();
 		public void cadastrarProduto(Leitura leitura);
-		public void procurarPorID(int numero);
+		public void procurarPorID(String titulo);
 		public void atualizarProduto(Leitura leitura);
-		public void deletarProduto(int numero);
+		public void deletarProduto(String titulo);
 }

@@ -67,6 +67,14 @@ public abstract class Leitura {
 	public void setPreco(float preco) {
 		this.preco = preco;
 	}
+	
+	public int getTipo() {
+		return tipo;
+	}
+
+	public void setTipo(int tipo) {
+		this.tipo = tipo;
+	}
 
 	public void visualizar() {
 		String tipo = "";
