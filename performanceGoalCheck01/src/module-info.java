@@ -4,5 +4,5 @@
 /**
  * 
  */
-module performanceGoalCheck {
+module performanceGoalCheck01 {
 }
